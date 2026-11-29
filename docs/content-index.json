@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-28T12:36:00+08:00",
+  "updated_at": "2026-11-29T12:33:31+08:00",
   "topics": [
     {
       "topic_id": "cr-api-acceptance",
@@ -105,7 +105,7 @@
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/pull/13",
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/actions/runs/45621951523"
       ],
-      "verified_at": "2026-11-26",
+      "verified_at": "2026-11-29",
       "status": "pr_pending",
       "content_url": null,
       "issue_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/issues/14",
