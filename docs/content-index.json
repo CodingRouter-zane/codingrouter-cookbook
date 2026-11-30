@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-29T12:33:31+08:00",
+  "updated_at": "2026-11-30T12:35:35+08:00",
   "topics": [
     {
       "topic_id": "cr-api-acceptance",
@@ -124,7 +124,7 @@
         "https://platform.claude.com/docs/en/build-with-claude/fast-mode",
         "https://platform.claude.com/docs/en/about-claude/pricing"
       ],
-      "verified_at": "2026-11-28",
+      "verified_at": "2026-11-30",
       "status": "published",
       "content_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/blob/main/docs/updates/2026-11-13-claude-opus-4-8-fast-migration.md",
       "issue_url": null,
@@ -529,7 +529,7 @@
         "https://platform.claude.com/docs/en/about-claude/model-deprecations",
         "https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide"
       ],
-      "verified_at": "2026-11-28",
+      "verified_at": "2026-11-30",
       "status": "published",
       "content_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/blob/main/docs/updates/2026-11-20-claude-sonnet-4-5-retirement.md",
       "issue_url": null,
@@ -580,15 +580,17 @@
     },
     {
       "topic_id": "cr-ai-sdk-live-route-invalid-model",
-      "title": "模型明明存在，网关为什么报 invalid_model？AI SDK 7.0.179 的 Live 路由检查",
+      "title": "模型明明存在，网关为什么报 invalid_model？先查 Live 路由，再换模型",
       "topic_type": "接入排错",
       "source_urls": [
         "https://github.com/vercel/ai/releases/tag/ai%407.0.179",
-        "https://developers.openai.com/api/docs/guides/live"
+        "https://developers.openai.com/api/docs/guides/live",
+        "https://github.com/vercel/ai/commit/7e55599fc74f33525233d62cc9153cac38352d5a",
+        "https://github.com/vercel/ai/blob/7e55599fc74f33525233d62cc9153cac38352d5a/content/providers/01-ai-sdk-providers/00-ai-gateway.mdx"
       ],
-      "verified_at": "2026-11-22",
-      "status": "candidate",
-      "content_url": null,
+      "verified_at": "2026-11-30",
+      "status": "published",
+      "content_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/blob/main/docs/troubleshooting/ai-sdk-live-route-invalid-model.md",
       "issue_url": null,
       "pr_url": null,
       "product_facts": {
