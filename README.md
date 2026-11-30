@@ -8,6 +8,7 @@ Practical guides for evaluating and integrating AI model APIs.
 
 | 教程 | 解决的问题 |
 | --- | --- |
+| [Live 路由 invalid_model 排错](docs/troubleshooting/ai-sdk-live-route-invalid-model.md) | WebSocket 连上后仍失败，怎样区分模型名、路由和会话状态？ |
 | [API 接入前的验收清单](docs/api-acceptance.md) | 接口能返回内容，是否足够上线？ |
 | [重试、停止与回退](docs/troubleshooting/retry-budget.md) | API 失败后，怎样避免越重试越慢？ |
 | [工具禁用的执行边界](docs/troubleshooting/tool-choice-none.md) | 写了 `toolChoice: 'none'`，怎样确认工具真的不会执行？ |
