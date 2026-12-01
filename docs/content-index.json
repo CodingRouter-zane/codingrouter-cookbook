@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-11-30T12:35:35+08:00",
+  "updated_at": "2026-12-01T12:28:42+08:00",
   "topics": [
     {
       "topic_id": "cr-api-acceptance",
@@ -117,14 +117,14 @@
     },
     {
       "topic_id": "cr-selection-cost-update",
-      "title": "快模式不是永久档位：Claude Opus 4.8 fast 11月30日下线，如何控制迁移成本",
+      "title": "Claude Opus 4.8 fast 已移除：保留标准档，还是迁移快模式？",
       "topic_type": "选型成本",
       "source_urls": [
         "https://platform.claude.com/docs/en/release-notes/overview",
         "https://platform.claude.com/docs/en/build-with-claude/fast-mode",
         "https://platform.claude.com/docs/en/about-claude/pricing"
       ],
-      "verified_at": "2026-11-30",
+      "verified_at": "2026-12-01",
       "status": "published",
       "content_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/blob/main/docs/updates/2026-11-13-claude-opus-4-8-fast-migration.md",
       "issue_url": null,
@@ -522,14 +522,14 @@
     },
     {
       "topic_id": "cr-claude-sonnet-4-5-retirement",
-      "title": "固定版本也会到期：Claude Sonnet 4.5 11月30日退休前怎么迁移？",
+      "title": "Claude Sonnet 4.5 已退役：怎样清理旧路由并验收替代模型？",
       "topic_type": "模型退役与接入迁移",
       "source_urls": [
         "https://platform.claude.com/docs/en/release-notes/overview",
         "https://platform.claude.com/docs/en/about-claude/model-deprecations",
         "https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide"
       ],
-      "verified_at": "2026-11-30",
+      "verified_at": "2026-12-01",
       "status": "published",
       "content_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/blob/main/docs/updates/2026-11-20-claude-sonnet-4-5-retirement.md",
       "issue_url": null,
