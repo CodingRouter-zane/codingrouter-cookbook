@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-01T12:28:42+08:00",
+  "updated_at": "2026-12-02T12:31:00+08:00",
   "topics": [
     {
       "topic_id": "cr-api-acceptance",
@@ -105,7 +105,7 @@
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/pull/13",
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/actions/runs/45621951523"
       ],
-      "verified_at": "2026-11-29",
+      "verified_at": "2026-12-02",
       "status": "pr_pending",
       "content_url": null,
       "issue_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/issues/14",
@@ -508,9 +508,10 @@
       "topic_type": "客户计费与权限边界",
       "source_urls": [
         "https://platform.claude.com/docs/en/release-notes/overview",
-        "https://platform.claude.com/docs/en/manage-claude/oauth-apps/organization-billing-connections"
+        "https://platform.claude.com/docs/en/manage-claude/oauth-apps/organization-billing-connections",
+        "https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing"
       ],
-      "verified_at": "2026-11-18",
+      "verified_at": "2026-12-02",
       "status": "candidate",
       "content_url": null,
       "issue_url": null,
