@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-02T12:31:00+08:00",
+  "updated_at": "2026-12-03T12:30:32+08:00",
   "topics": [
     {
       "topic_id": "cr-api-acceptance",
@@ -509,9 +509,11 @@
       "source_urls": [
         "https://platform.claude.com/docs/en/release-notes/overview",
         "https://platform.claude.com/docs/en/manage-claude/oauth-apps/organization-billing-connections",
-        "https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing"
+        "https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing",
+        "https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/errors",
+        "https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/manage-customers"
       ],
-      "verified_at": "2026-12-02",
+      "verified_at": "2026-12-03",
       "status": "candidate",
       "content_url": null,
       "issue_url": null,
