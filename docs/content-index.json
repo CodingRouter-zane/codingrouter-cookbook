@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-03T12:30:32+08:00",
+  "updated_at": "2026-12-04T12:36:40+08:00",
   "topics": [
     {
       "topic_id": "cr-api-acceptance",
@@ -504,7 +504,7 @@
     },
     {
       "topic_id": "cr-claude-linked-billing-boundary",
-      "title": "让客户自己付 Claude 账单，为什么不能当成零风险转嫁成本？",
+      "title": "客户自己付 Claude 账单，为什么应用仍可能承担费用？",
       "topic_type": "客户计费与权限边界",
       "source_urls": [
         "https://platform.claude.com/docs/en/release-notes/overview",
@@ -513,9 +513,9 @@
         "https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/errors",
         "https://platform.claude.com/docs/en/manage-claude/oauth-apps/linked-billing/manage-customers"
       ],
-      "verified_at": "2026-12-03",
-      "status": "candidate",
-      "content_url": null,
+      "verified_at": "2026-12-04",
+      "status": "published",
+      "content_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/blob/main/docs/updates/2026-12-04-claude-linked-billing-cost-boundary.md",
       "issue_url": null,
       "pr_url": null,
       "product_facts": {
