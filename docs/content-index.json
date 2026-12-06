@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-05T12:33:33+08:00",
+  "updated_at": "2026-12-06T12:36:33+08:00",
   "topics": [
     {
       "topic_id": "cr-api-acceptance",
@@ -105,7 +105,7 @@
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/pull/13",
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/actions/runs/45621951523"
       ],
-      "verified_at": "2026-12-05",
+      "verified_at": "2026-12-06",
       "status": "pr_pending",
       "content_url": null,
       "issue_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/issues/14",
@@ -349,7 +349,7 @@
         "https://platform.claude.com/docs/en/build-with-claude/message-threads",
         "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention"
       ],
-      "verified_at": "2026-12-05",
+      "verified_at": "2026-12-06",
       "status": "candidate",
       "content_url": null,
       "issue_url": null,
