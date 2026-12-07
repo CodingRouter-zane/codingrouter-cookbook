@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-06T12:36:33+08:00",
+  "updated_at": "2026-12-07T12:29:45+08:00",
   "topics": [
     {
       "topic_id": "cr-api-acceptance",
@@ -342,16 +342,16 @@
     },
     {
       "topic_id": "cr-claude-message-threads",
-      "title": "少传历史不等于少留状态：Claude Message Threads 的速度与恢复边界",
+      "title": "少传历史，不等于不用保存历史：Claude 线程 404 后怎样恢复？",
       "topic_type": "Agent接入与状态管理",
       "source_urls": [
         "https://platform.claude.com/docs/en/release-notes/overview",
         "https://platform.claude.com/docs/en/build-with-claude/message-threads",
         "https://platform.claude.com/docs/en/manage-claude/api-and-data-retention"
       ],
-      "verified_at": "2026-12-06",
-      "status": "candidate",
-      "content_url": null,
+      "verified_at": "2026-12-07",
+      "status": "published",
+      "content_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/blob/main/docs/troubleshooting/claude-message-threads-recovery.md",
       "issue_url": null,
       "pr_url": null,
       "product_facts": {
