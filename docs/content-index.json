@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-07T12:29:45+08:00",
+  "updated_at": "2026-12-08T12:32:50+08:00",
   "topics": [
     {
       "topic_id": "cr-api-acceptance",
@@ -105,7 +105,7 @@
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/pull/13",
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/actions/runs/45621951523"
       ],
-      "verified_at": "2026-12-06",
+      "verified_at": "2026-12-08",
       "status": "pr_pending",
       "content_url": null,
       "issue_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/issues/14",
@@ -436,9 +436,12 @@
       "title": "Agent 服务自托管了，模型请求就不出域吗？Claude Managed Agents 的部署边界",
       "topic_type": "选型成本",
       "source_urls": [
-        "https://platform.claude.com/docs/en/release-notes/overview"
+        "https://platform.claude.com/docs/en/release-notes/overview",
+        "https://platform.claude.com/docs/en/managed-agents/self-hosted",
+        "https://platform.claude.com/docs/en/managed-agents/self-hosted-data-and-access",
+        "https://platform.claude.com/docs/en/managed-agents/self-hosted/differences"
       ],
-      "verified_at": "2026-11-14",
+      "verified_at": "2026-12-08",
       "status": "candidate",
       "content_url": null,
       "issue_url": null,
