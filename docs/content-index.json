@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-09T12:30:44+08:00",
+  "updated_at": "2026-12-10T12:35:00+08:00",
   "topics": [
     {
       "topic_id": "cr-api-acceptance",
@@ -105,7 +105,7 @@
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/pull/13",
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/actions/runs/45621951523"
       ],
-      "verified_at": "2026-12-09",
+      "verified_at": "2026-12-10",
       "status": "pr_pending",
       "content_url": null,
       "issue_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/issues/14",
@@ -440,9 +440,10 @@
         "https://platform.claude.com/docs/en/managed-agents/self-hosted",
         "https://platform.claude.com/docs/en/managed-agents/self-hosted-data-and-access",
         "https://platform.claude.com/docs/en/managed-agents/self-hosted/differences",
-        "https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants"
+        "https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants",
+        "https://platform.claude.com/docs/en/managed-agents/self-hosted/workload-authorization-grants"
       ],
-      "verified_at": "2026-12-09",
+      "verified_at": "2026-12-10",
       "status": "candidate",
       "content_url": null,
       "issue_url": null,
