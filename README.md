@@ -8,6 +8,7 @@ Practical guides for evaluating and integrating AI model APIs.
 
 | 教程 | 解决的问题 |
 | --- | --- |
+| [Agent 自托管部署与责任清单](docs/updates/2026-12-11-claude-self-hosted-deployment-boundary.md) | 服务搬进内网后，推理去向、身份和隔离预算怎样验收？ |
 | [Claude 线程失效与断流恢复](docs/troubleshooting/claude-message-threads-recovery.md) | 少传历史后，404、断流与进程重启该续接还是重建？ |
 | [Live 路由 invalid_model 排错](docs/troubleshooting/ai-sdk-live-route-invalid-model.md) | WebSocket 连上后仍失败，怎样区分模型名、路由和会话状态？ |
 | [API 接入前的验收清单](docs/api-acceptance.md) | 接口能返回内容，是否足够上线？ |
