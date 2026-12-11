@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-10T12:35:00+08:00",
+  "updated_at": "2026-12-11T12:50:00+08:00",
   "topics": [
     {
       "topic_id": "cr-api-acceptance",
@@ -105,7 +105,7 @@
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/pull/13",
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/actions/runs/45621951523"
       ],
-      "verified_at": "2026-12-10",
+      "verified_at": "2026-12-11",
       "status": "pr_pending",
       "content_url": null,
       "issue_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/issues/14",
@@ -433,7 +433,7 @@
     },
     {
       "topic_id": "cr-claude-self-hosted-managed-agents-boundary",
-      "title": "Agent 服务自托管了，模型请求就不出域吗？Claude Managed Agents 的部署边界",
+      "title": "Agent 服务搬进内网，模型请求就不出域了吗？部署前先算清三笔责任账",
       "topic_type": "选型成本",
       "source_urls": [
         "https://platform.claude.com/docs/en/release-notes/overview",
@@ -443,9 +443,9 @@
         "https://platform.claude.com/docs/en/managed-agents/workload-authorization-grants",
         "https://platform.claude.com/docs/en/managed-agents/self-hosted/workload-authorization-grants"
       ],
-      "verified_at": "2026-12-10",
-      "status": "candidate",
-      "content_url": null,
+      "verified_at": "2026-12-11",
+      "status": "published",
+      "content_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/blob/main/docs/updates/2026-12-11-claude-self-hosted-deployment-boundary.md",
       "issue_url": null,
       "pr_url": null,
       "product_facts": {
