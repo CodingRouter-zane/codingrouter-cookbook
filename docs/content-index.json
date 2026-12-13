@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-12T12:35:00+08:00",
+  "updated_at": "2026-12-13T12:32:00+08:00",
   "topics": [
     {
       "topic_id": "cr-api-acceptance",
@@ -105,7 +105,7 @@
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/pull/13",
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/actions/runs/45621951523"
       ],
-      "verified_at": "2026-12-12",
+      "verified_at": "2026-12-13",
       "status": "pr_pending",
       "content_url": null,
       "issue_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/issues/14",
@@ -423,7 +423,7 @@
         "https://ai-sdk.dev/docs/ai-sdk-core/telemetry",
         "https://github.com/vercel/ai/commit/8da48db187f5d8dfd56e086f4ace14623a66e219"
       ],
-      "verified_at": "2026-12-12",
+      "verified_at": "2026-12-13",
       "status": "candidate",
       "content_url": null,
       "issue_url": null,
