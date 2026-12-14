@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-13T12:32:00+08:00",
+  "updated_at": "2026-12-14T12:37:08+08:00",
   "topics": [
     {
       "topic_id": "cr-api-acceptance",
@@ -105,7 +105,7 @@
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/pull/13",
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/actions/runs/45621951523"
       ],
-      "verified_at": "2026-12-13",
+      "verified_at": "2026-12-14",
       "status": "pr_pending",
       "content_url": null,
       "issue_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/issues/14",
@@ -416,16 +416,16 @@
     },
     {
       "topic_id": "cr-ai-sdk-telemetry-content-controls",
-      "title": "关了 recordInputs，嵌套内容就一定不会进遥测吗？AI SDK 7.0.163 升级检查",
+      "title": "关了 recordInputs，为什么还不能承诺“日志无原文”？AI SDK 遥测排错清单",
       "topic_type": "可观测性与隐私",
       "source_urls": [
         "https://github.com/vercel/ai/releases/tag/ai%407.0.163",
         "https://ai-sdk.dev/docs/ai-sdk-core/telemetry",
         "https://github.com/vercel/ai/commit/8da48db187f5d8dfd56e086f4ace14623a66e219"
       ],
-      "verified_at": "2026-12-13",
-      "status": "candidate",
-      "content_url": null,
+      "verified_at": "2026-12-14",
+      "status": "published",
+      "content_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/blob/main/docs/troubleshooting/ai-sdk-telemetry-content-boundaries.md",
       "issue_url": null,
       "pr_url": null,
       "product_facts": {
