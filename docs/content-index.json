@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-14T12:37:08+08:00",
+  "updated_at": "2026-12-15T12:29:00+08:00",
   "topics": [
     {
       "topic_id": "cr-api-acceptance",
@@ -105,7 +105,7 @@
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/pull/13",
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/actions/runs/45621951523"
       ],
-      "verified_at": "2026-12-14",
+      "verified_at": "2026-12-15",
       "status": "pr_pending",
       "content_url": null,
       "issue_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/issues/14",
@@ -497,9 +497,10 @@
       "topic_type": "选型成本与异步工作流",
       "source_urls": [
         "https://developers.openai.com/api/docs/changelog",
-        "https://developers.openai.com/api/docs/guides/background"
+        "https://developers.openai.com/api/docs/guides/background",
+        "https://developers.openai.com/api/docs/pricing"
       ],
-      "verified_at": "2026-11-18",
+      "verified_at": "2026-12-15",
       "status": "candidate",
       "content_url": null,
       "issue_url": null,
