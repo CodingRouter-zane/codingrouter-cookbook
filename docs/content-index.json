@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-17T12:34:00+08:00",
+  "updated_at": "2026-12-18T12:31:38+08:00",
   "topics": [
     {
       "topic_id": "cr-api-acceptance",
@@ -105,7 +105,7 @@
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/pull/13",
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/actions/runs/45621951523"
       ],
-      "verified_at": "2026-12-17",
+      "verified_at": "2026-12-18",
       "status": "pr_pending",
       "content_url": null,
       "issue_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/issues/14",
@@ -493,7 +493,7 @@
     },
     {
       "topic_id": "cr-openai-background-window-cost",
-      "title": "等两小时能便宜30%，但用户还在等吗？后台完成窗口如何算真实任务成本",
+      "title": "模型 Token 便宜30%，按时交付却未必更省：后台完成窗口选型清单",
       "topic_type": "选型成本与异步工作流",
       "source_urls": [
         "https://developers.openai.com/api/docs/changelog",
@@ -501,9 +501,9 @@
         "https://developers.openai.com/api/docs/pricing",
         "https://developers.openai.com/api/docs/guides/batch"
       ],
-      "verified_at": "2026-12-17",
-      "status": "candidate",
-      "content_url": null,
+      "verified_at": "2026-12-18",
+      "status": "published",
+      "content_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/blob/main/docs/updates/2026-12-18-background-window-task-cost.md",
       "issue_url": null,
       "pr_url": null,
       "product_facts": {
