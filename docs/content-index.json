@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-18T12:31:38+08:00",
+  "updated_at": "2026-12-19T12:34:17+08:00",
   "topics": [
     {
       "topic_id": "cr-api-acceptance",
@@ -105,7 +105,7 @@
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/pull/13",
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/actions/runs/45621951523"
       ],
-      "verified_at": "2026-12-18",
+      "verified_at": "2026-12-19",
       "status": "pr_pending",
       "content_url": null,
       "issue_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/issues/14",
@@ -501,7 +501,7 @@
         "https://developers.openai.com/api/docs/pricing",
         "https://developers.openai.com/api/docs/guides/batch"
       ],
-      "verified_at": "2026-12-18",
+      "verified_at": "2026-12-19",
       "status": "published",
       "content_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/blob/main/docs/updates/2026-12-18-background-window-task-cost.md",
       "issue_url": null,
