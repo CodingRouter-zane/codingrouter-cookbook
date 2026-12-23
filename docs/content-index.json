@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-22T12:26:22+08:00",
+  "updated_at": "2026-12-23T12:27:51+08:00",
   "topics": [
     {
       "topic_id": "cr-api-acceptance",
@@ -105,7 +105,7 @@
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/pull/13",
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/actions/runs/45621951523"
       ],
-      "verified_at": "2026-12-22",
+      "verified_at": "2026-12-23",
       "status": "pr_pending",
       "content_url": null,
       "issue_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/issues/14",
@@ -139,9 +139,11 @@
       "title": "API 没改，语音模型却换了：如何管理 Grok Voice latest 升级",
       "topic_type": "接入迁移",
       "source_urls": [
-        "https://docs.x.ai/developers/release-notes"
+        "https://docs.x.ai/developers/release-notes",
+        "https://docs.grok.com/developers/release-notes",
+        "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech"
       ],
-      "verified_at": "2026-10-17",
+      "verified_at": "2026-12-23",
       "status": "candidate",
       "content_url": null,
       "issue_url": null,
