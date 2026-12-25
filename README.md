@@ -8,6 +8,7 @@ Practical guides for evaluating and integrating AI model APIs.
 
 | 教程 | 解决的问题 |
 | --- | --- |
+| [语音待机与恢复成本](docs/updates/2026-12-25-live-standby-recovery-cost.md) | 用户不说话时，怎样比较 active、standby 与断线重建？ |
 | [审批续跑与服务端工具上下文](docs/troubleshooting/ai-sdk-approval-continuation-context.md) | 第一次审批正确，恢复执行时怎样核对当前定义、输入与权限？ |
 | [后台窗口与按期交付成本](docs/updates/2026-12-18-background-window-task-cost.md) | 模型 Token 有折扣，为什么每个按期合格结果仍可能更贵？ |
 | [AI SDK 遥测与应用日志边界](docs/troubleshooting/ai-sdk-telemetry-content-boundaries.md) | 关闭内容记录后，如何逐层检查原文是否仍进入诊断链？ |
