@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-24T12:35:08+08:00",
+  "updated_at": "2026-12-25T12:34:09+08:00",
   "topics": [
     {
       "topic_id": "cr-api-acceptance",
@@ -105,7 +105,7 @@
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/pull/13",
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/actions/runs/45621951523"
       ],
-      "verified_at": "2026-12-24",
+      "verified_at": "2026-12-25",
       "status": "pr_pending",
       "content_url": null,
       "issue_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/issues/14",
@@ -578,7 +578,7 @@
     },
     {
       "topic_id": "cr-openai-live-standby-cost",
-      "title": "语音助手保持连接还是直接断开？用 GPT-Live standby 控制空闲成本与唤醒延迟",
+      "title": "用户不说话，语音助手还在计费？待机与断线之间怎样选",
       "topic_type": "选型成本与接入",
       "source_urls": [
         "https://developers.openai.com/api/docs/changelog",
@@ -588,9 +588,9 @@
         "https://developers.openai.com/api/docs/pricing",
         "https://developers.openai.com/api/docs/models/gpt-live-1.2"
       ],
-      "verified_at": "2026-12-24",
-      "status": "candidate",
-      "content_url": null,
+      "verified_at": "2026-12-25",
+      "status": "published",
+      "content_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/blob/main/docs/updates/2026-12-25-live-standby-recovery-cost.md",
       "issue_url": null,
       "pr_url": null,
       "product_facts": {
