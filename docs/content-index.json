@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-28T12:32:43+08:00",
+  "updated_at": "2026-12-29T12:35:22+08:00",
   "topics": [
     {
       "topic_id": "cr-api-acceptance",
@@ -105,7 +105,7 @@
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/pull/13",
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/actions/runs/45621951523"
       ],
-      "verified_at": "2026-12-28",
+      "verified_at": "2026-12-29",
       "status": "pr_pending",
       "content_url": null,
       "issue_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/issues/14",
@@ -143,7 +143,7 @@
         "https://docs.grok.com/developers/release-notes",
         "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech"
       ],
-      "verified_at": "2026-12-28",
+      "verified_at": "2026-12-29",
       "status": "published",
       "content_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/blob/main/docs/troubleshooting/grok-voice-latest-version-control.md",
       "issue_url": null,
