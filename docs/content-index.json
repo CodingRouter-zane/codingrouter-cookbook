@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-12-29T12:35:22+08:00",
+  "updated_at": "2026-12-30T12:33:28+08:00",
   "topics": [
     {
       "topic_id": "cr-api-acceptance",
@@ -105,7 +105,7 @@
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/pull/13",
         "https://github.com/CodingRouter-zane/codingrouter-cookbook/actions/runs/45621951523"
       ],
-      "verified_at": "2026-12-29",
+      "verified_at": "2026-12-30",
       "status": "pr_pending",
       "content_url": null,
       "issue_url": "https://github.com/CodingRouter-zane/codingrouter-cookbook/issues/14",
@@ -293,9 +293,10 @@
       "topic_type": "接入排错",
       "source_urls": [
         "https://docs.x.ai/developers/release-notes",
-        "https://docs.x.ai/developers/advanced-api-usage/custom-moderation-controls"
+        "https://docs.x.ai/developers/advanced-api-usage/custom-moderation-controls",
+        "https://docs.grok.com/developers/advanced-api-usage/custom-moderation-controls"
       ],
-      "verified_at": "2026-10-31",
+      "verified_at": "2026-12-30",
       "status": "candidate",
       "content_url": null,
       "issue_url": null,
